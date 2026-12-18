@@ -1,0 +1,175 @@
+[kccsf-cmfps::eligibility_text::0]
+Kisan Credit Card Scheme for Fisheries- Chief Minister Fishermen Prosperity Scheme | Madhya Pradesh | Fisheries Department
+Eligibility: 1. The applicant must be a landholding farmer, marginal farmer, small farmer, fish farmer, livestock owner, BPL beneficiary, unorganized worker card holder, or registered worker. 
+1. The applicant must be engaged in fisheries activities.
+
+[ipsafmsme::eligibility_text::0]
+Investment Promotion Scheme (IPS) for MSME Sector: Awards For MSMEs | Dadra & Nagar Haveli and Daman & Diu | Department of Industries
+Eligibility: 1. Should be a New Manufacturing/ Service units or Existing Manufacturing/ Service units which undertakes Expansion/ Diversification in MSME sector.
+ 1. The unit should have commenced the commercial production between 20.05.2022 to 19.05.2027.
+ 1. Unit should be located in the U.T. of Dadra and Nagar Haveli & Daman and Diu.
+
+[ismole::eligibility_text::0]
+Internship Scheme Of The Ministry Of Labour & Employment | Central | Ministry Of Labour and Employment
+Eligibility: - The applicant should be pursuing law [in the last two years of degree course] or Law Graduates or students pursuing Post Graduation in Law or Research Scholars in Law or pursuing MBA / MSW / MSc / MA enrolled in a recognized University/Institution within India or abroad.
+
+[mssfsbu::eligibility_text::0]
+Market Support Scheme for Smaller Business Units | Goa | Information and Publicity Department
+Eligibility: 1. All the new and existing units must have their operations in Goa.
+2. The applicant must be one of the below:
+
+- Proprietorship Firm
+- Private Limited Company incorporated under the Companies Act, 2013 (or equivalent)
+- Public Limited Company incorporated under the Companies Act, 2013 (or equivalent)
+- Registered Partnership Firm incorporated under the Indian Partnership Act, 1932 (or equivalent)
+- Limited Liability Partnership incorporated under the Limited Liability Partnership Act, 2008 (or equivalent)
+
+4. The bank accounts of the unit and/or its partner(s)/director(s) should be linked to Aadhaar.
+5. Pre-approval from the Committee is required prior to attending an exhibition in order to claim a reimbursement.
+
+[mmmgis::eligibility_text::0]
+Mukhyamantri Alpasankhyak Medhwi Balika Protsahan Yojana | Uttarakhand | Minority Welfare, Uttarakhand
+Eligibility: 1. The applicant must belong to a minority community in Uttarakhand.
+2. The applicant must be a girl student.
+3. The girl student must have secured 60% or more marks as an institutional candidate in the High School Examination of the Uttarakhand Secondary Education Board / Madrasa Board or its equivalent (Munshi/Maulvi), or in the Intermediate Examination or its equivalent (Alim).
+4. The applicant’s mother/father/guardian should belong to the Below Poverty Line (BPL) category, or their annual family income from all sources should not exceed:
+
+ - ₹81,000 in rural areas
+ - ₹1,03,000 in urban areas
+
+5. The girl student must be unmarried.
+6. The age of the girl student should not be more than 20 years.
+7. A maximum of two daughters from the same family can avail of this benefit.
+
+[gsis-icfsfpu::benefits::0]
+Grant of Subsidy For Setting up of Ice-Plant /Cold Storage/Fish Processing Unit | Puducherry | Fisheries and Fishermen Welfare Department, Puducherry
+Benefits: - 10% subsidy, subject to a maximum of ₹3,00,000 per unit, for the establishment of Ice Plant-cum-Cold Storage.
+- 10% subsidy, subject to a maximum of ₹10,00,000 per unit, for the establishment of a Processing Unit.
+- Grant-in-aid for construction and maintenance of fishing harbor, fish landing center, fish landing jetty, fish drying platform, fish curing yard, work sheds, cyclone shelters, community halls, etc.
+
+[tcfsap::benefits::0]
+Training Centre for Specially-Abled Persons | Mizoram | Social Welfare Department
+Benefits: - One year of vocational training in tailoring and shoemaking.
+- A monthly stipend of ₹250/- is given to the trainees.
+- Hand sewing machine/Treadle sewing machine/Cobbler tools are given to them upon completion of the course.
+
+[shreyas::benefits::0]
+Scholarships for Higher Education for Young Achievers Scheme (SHREYAS)  (OBC & Others) | Central | Ministry Of Social Justice and Empowerment
+Benefits: 1. The scheme provides 1,000 Junior Research Fellowships per year for eligible OBC students. Out of the total 1,000 slots, 750 fellowship slots are allocated for subjects covered under the University Grants Commission National Eligibility Test – Junior Research Fellowship.
+1. The remaining 250 fellowship slots are allocated for subjects covered under the Council of Scientific and Industrial Research–University Grants Commission National Eligibility Test – Junior Research Fellowship for Science streams.
+1. These 1,000 fellowship slots are over and above the number of Other Backwards Classes students selected under the normal reservation policy of the Government for University Grants Commission fellowships.
+1. **Rate of fellowship:** 
+
+- The rates of fellowship for JRF and SRF will be at par with the UGC Fellowships. Presently, these rates are as follows:
+
+[tshmcy::benefits::0]
+Theka Shramik, Gharelu Mahila Kamgar Evan Hamaal Shramik Ke Bachcho Hetu Chhaatravrtti Yojana | Chhattisgarh | Labour Department
+Benefits: - Financial assistance provided according to the below table
+
+ClassesBoy Students (Annual Scholarship amount)Girl Students (Annual Scholarship amount)Class I to V₹500/-₹750/-Class VI to VIII₹750/-₹1,000/-Class IX to XII₹1,000/-₹1,500/-Graduation ( BA, BSe, BCom)₹1,500/-₹2,000/-Post Graduation (MA , MSe, M.Com, Diploma)₹2,500/-₹3,000/-Pursuing graduate level professional course₹3,000/-₹4,000/-Studying for professional level, doing PhD or research work₹4,000/-₹5,000/-
+
+[mcty::benefits::0]
+Motorcycle Taxi Yojana | Uttarakhand | Co-Operative Department
+Benefits: - The applicant will be provided an interest-free loan for a period of 2 years to purchase scooters or motorcycles for transporting tourists/travelers from one place to another at major tourist destinations. 
+ - The loan will cover 75% of the total cost or ₹1.75 lakh per scooter/motorcycle, whichever is lower. The remaining 25% of the amount must be arranged by the applicant. 
+ - An applicant can purchase a maximum of 10 scooters/motorcycles.
+
+[sparsh20construction::documents_required::0]
+Scheme for Promotion of Affordable Rental Smart Housing (SPARSH 2.0): Construction and Redevelopment Incentives | Dadra & Nagar Haveli and Daman & Diu | Labour & Employment Department
+Documents required: Construction Plan
+Approved Layout Plan
+Construction Permission Documents
+Occupancy Certificate
+Non-Agricultural Permission Documents
+SPARSH 2.0 Registration Documents
+
+[tfrosps::documents_required::0]
+Tuition Fee Reimbursement of Sainik/Public Schools | Madhya Pradesh | Department of De-notified, Nomadic and Semi-nomadic Welfare Department
+Documents required: Passport-size Photograph
+Aadhaar Card
+Domicile Certificate
+Caste Certificate
+Samagra ID
+Bank Account Details
+Proof of Enrolment into a Sainik School / Institution
+
+[mpfs::documents_required::0]
+Meghalaya Poultry Farming Scheme | Meghalaya | Planning Department
+Documents required: Individuals
+Proof of Address of Applicant (Voter ID/Passport/Driving License)
+PAN Card
+Latest Bank Statement (Last 6 months)
+Ration Card
+Training certificate
+Land ownership or notarized lease certificate (if applicable)Download 
+Self Declaration Download 
+Registered Entities
+GST Certificate (if available)
+Incorporation Certificate or Registration Certificate
+Proof of Address of Applicant (Voter ID / Passport / Driving License)
+PAN Card
+Training certificates for at least 2 members
+Latest Bank Statement (Last 6 months)
+Self Declaration Download
+Land ownership or notarized lease certificate (if applicable) Download
+Unregistered Entities
+Proof of Address of Applicant (Voter ID / Passport / Driving License)
+PAN Card
+Latest Bank Statement (Last 6 months)
+Ration Card of Applicant
+Training certificates for at least 2 members
+Self Declaration Download 
+Land ownership or notarized lease certificate (if applicable) Download
+
+[sgfaiweps::documents_required::0]
+Scheme for Grant of Financial Assistance to Industrial Workers/Employee for Purchase of Spectacles | Goa | Labour and Employment Department
+Documents required: Cash Receipt for Spectacle Purchase.
+Prescription From a Qualified Optician/Doctor.
+Certificate of the Medical Officer of the Organisation.
+Certificate of the Eye Specialist.
+Certificate of Management/Contractor stating the Completion of One Year of Service in the Industrial Establishment.
+Any Additional Documents as Required by the Labour Welfare Board (if Applicable).
+
+[sjhmpds::application_process::0]
+Sarna /Jahersthan/Hadgadi & Masna Protection and Development Scheme | Jharkhand | Department of Scheduled Tribe, Scheduled Caste, Minority and Backward Class Welfare
+How to apply: [Offline]
+Site Identification & Proposal Preparation: 
+The Gram Sabha identifies the site and prepares a project proposal.
+Beneficiary Committee Formation: 
+A tribal-only committee is formed under the guidance of traditional village leaders.
+Approval from Gram Sabha: 
+The project is formally approved and documented.
+Submission to District Welfare Office/ITDA: 
+The proposal, along with required documents, is submitted.
+Technical Assessment & Approval: 
+A review is conducted for feasibility and budgetary sanction.
+Administrative Sanction: 
+Final approval is granted by the concerned department.
+The approved funds are released to the Beneficiary Committee.
+
+[dadoe::application_process::0]
+Development and Dissemination of e-Content | Uttarakhand | Science And Technology
+How to apply: [Online]
+Students can access certain e-learning materials by visiting the USERC website, https://www.userc.in. However, to access the full course, they can download the Vidyasaar app from the Google Play Store and register their mobile number free of charge.
+In schools without internet access, USERC provides a device to the school, enabling students to access the entire course offline.
+
+[manf::application_process::0]
+Maulana Azad National Fellowship For Minority Students | Central | Ministry Of Minority Affairs
+How to apply: [Online]
+The candidates should apply and appear in UGC-NET / Joint CSIR-UGC Test for both i.e. Junior Research Fellowship (JRF) as well as Eligibility for Assistant Professor. 
+This fellowship is awarded only through UGC-NET / Joint CSIR-UGC Test. 
+Applicant have to visit the official portal https://nta.ac.in/ for UGC-NET and https://csirhrdg.res.in/ for CSIR-UGC.
+For the candidates who had already taken admission into M.Phil / Ph.D while applying for the concerned UGC-NET/ Joint CSIR-UGC Test, the validity period of the offer is three months w.e.f. the date of issue of Award letter.
+
+[stastya::description::0]
+Scheme to Award Scholarship to Young Artists | Tamil Nadu | Art and Culture Department
+Overview: The "Scheme to Award Scholarship to Young Artists" was launched by the Art and Culture Department, Government of Tamil Nadu. The scheme aims to encourage the postgraduate and graduate students of the Government College of Fine Arts, Chennai & Kumbakonam by awarding scholarships every year.
+
+[cmgcpsi::description::0]
+Chief Minister’s Girl Child Protection Scheme-I | Tamil Nadu | Department of Social Welfare and Women Empowerment
+Overview: The 'Chief Minister’s Girl Child Protection Scheme-I' was launched by the Social Welfare and Women Empowerment Department, Govt. of Tamil Nadu. The scheme aims to provide financial assistance to girl children of poor families as well as to promote girl child education & eradicate female infanticide.
+
+[cmdrsr::description::0]
+Mukhyamantri Asahaya Punarwas Yojana | Rajasthan | Social Justice and Empowerment Department
+Overview: The scheme aims to provide financial assistance and rehabilitation support to destitute individuals who are orphaned, abandoned by their parents, or have no one to care for them. Beneficiaries receive one-time financial aid and support for admission to day-care centers or old-age homes.
+
