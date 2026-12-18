@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+datasets
+sentence-transformers
+rank_bm25
+streamlit
